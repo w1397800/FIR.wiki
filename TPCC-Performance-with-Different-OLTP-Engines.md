@@ -3,7 +3,7 @@
 
 <body>
 
-<h2>Performance Data</h2>
+<h2>Result Image</h2>
 ![](https://github.com/w1397800/FIR/blob/master/experiment_results/Figure%208%20a%20Performance%20Ratio%20on%20TPCC.png)
 <table>
   <tr>
