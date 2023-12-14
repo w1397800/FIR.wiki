@@ -1,5 +1,5 @@
 # Checkpoint Speed
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12a.png" alt="Example Image" width="400" height="250">
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12a.png" alt="Example Image" width="500" height="350">
 <table>
   <tr>
     <th>Engines/ZipF</th>
