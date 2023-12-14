@@ -1,4 +1,4 @@
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure10.png" alt="Example Image" width="600" height="400">
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure10.png" alt="Example Image" width="800" height="400">
 <table>
   <tr>
     <th>Engines/Recover Phase</th>
