@@ -5,7 +5,10 @@
 
 <h2>Result Data and Image</h2>
 
-![123](https://github.com/w1397800/FIR/blob/master/experiment_results/Figure8a.png)
+
+<img src="experiment_results/Figure8a.png" alt="Example Image" width="600" height="400">
+
+
 
 <table>
   <tr>
