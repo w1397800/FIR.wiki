@@ -12,14 +12,14 @@ href="file:///C:/Users/wjh/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/wjh/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <!--[if !mso]>
-<style>
+
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 x\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
 </style>
 <![endif]-->
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
