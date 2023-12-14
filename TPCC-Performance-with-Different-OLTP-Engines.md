@@ -3,7 +3,7 @@
  
 <body>
 
-<h2>Performance Data</h2>
+<h2>Throughput(M/s)</h2>
 
 <table>
   <tr>
