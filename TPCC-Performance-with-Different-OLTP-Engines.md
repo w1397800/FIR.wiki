@@ -17,7 +17,7 @@ v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 x\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-</style>
+
 <![endif]-->
 
 <!--table
@@ -112,7 +112,7 @@ rt
 	mso-char-type:none;
 	display:none;}
 -->
-</style>
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">
