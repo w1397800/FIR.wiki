@@ -12,14 +12,14 @@ href="file:///C:/Users/wjh/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/wjh/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <!--[if !mso]>
-
+<style>
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 x\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-
+</style>
 <![endif]-->
-
+<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -91,11 +91,11 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl64
+.xl66
 	{font-size:10.5pt;
 	font-family:"Times New Roman", serif;
 	mso-font-charset:0;}
-.xl65
+.xl67
 	{font-family:"Times New Roman", serif;
 	mso-font-charset:0;}
 ruby
@@ -112,14 +112,15 @@ rt
 	mso-char-type:none;
 	display:none;}
 -->
-
+</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
 
 
-DRAM-DB(No   Log) | 1.204512 | 1.678795 | 1.879862 | 2.076573 | 2.031162 | 1.960758 | 1204512 | 1678795 | 1879862 | 2076573 | 2031162 | 1960758
+Thread No | 10 | 20 | 30 | 40 | 50 | 60 |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+DRAM-DB(No Log) | 1.204512 | 1.678795 | 1.879862 | 2.076573 | 2.031162 | 1.960758 | 1204512 | 1678795 | 1879862 | 2076573 | 2031162 | 1960758
 FIR | 1.013469 | 1.410534 | 1.612385 | 1.710732 | 1.690894 | 1.686576 | 1013469 | 1410534 | 1612385 | 1710732 | 1690894 | 1686576
 Zen | 1.020712 | 1.47483 | 1.670856 | 1.723346 | 1.700652 | 1.693427 | 1020712 | 1474830 | 1670856 | 1723346 | 1700652 | 1693427
 WBL (NVM Index) | 0.603236 | 0.853263 | 0.923415 | 0.952751 | 0.944791 | 0.918852 | 603236 | 853263 | 923415 | 952751 | 944791 | 918852
