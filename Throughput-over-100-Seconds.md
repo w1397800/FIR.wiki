@@ -1,4 +1,5 @@
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure13.png" alt="Example Image" width="600" height="350">
+
+
 | Time/Checkpoint Model | Baseline | Cost Model | Full     |
 |------------------------|----------|------------|----------|
 | 1                      | 1.765852 | 1.755782   | 1.76082  |
