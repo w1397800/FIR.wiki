@@ -1,51 +1,13 @@
 # Checkpoint Speed
 <img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12a.png" alt="Example Image" width="500" height="350">
-<table>
-  <tr>
-    <th>Engines/ZipF</th>
-    <th>0</th>
-    <th>0.1</th>
-    <th>0.2</th>
-    <th>0.3</th>
-    <th>0.4</th>
-    <th>0.5</th>
-    <th>0.6</th>
-    <th>0.7</th>
-  </tr>
-  <tr>
-    <td>Full</td>
-    <td>5.575</td>
-    <td>5.629</td>
-    <td>5.658</td>
-    <td>5.721</td>
-    <td>5.777</td>
-    <td>5.812</td>
-    <td>5.852</td>
-    <td>5.928</td>
-  </tr>
-  <tr>
-    <td>Incremental</td>
-    <td>8.651</td>
-    <td>8.761</td>
-    <td>8.458</td>
-    <td>8.384</td>
-    <td>8.236</td>
-    <td>7.863</td>
-    <td>7.329</td>
-    <td>6.558</td>
-  </tr>
-  <tr>
-    <td>Cost Model</td>
-    <td>5.715</td>
-    <td>5.811</td>
-    <td>5.795</td>
-    <td>5.554</td>
-    <td>5.934</td>
-    <td>6.016</td>
-    <td>5.923</td>
-    <td>6.111</td>
-  </tr>
-</table>
+
+| Engines/ZipF | 0    | 0.1  | 0.2  | 0.3  | 0.4  | 0.5  | 0.6  | 0.7  | 0.8  | 0.9  |
+|--------------|------|------|------|------|------|------|------|------|------|------|
+| Full         | 5.575| 5.629| 5.658| 5.721| 5.777| 5.812| 5.852| 5.928| 5.951| 6.131|
+| Incremental  | 8.651| 8.761| 8.458| 8.384| 8.236| 7.863| 7.329| 6.558| 5.58 | 3.656|
+| Cost Model   | 5.715| 5.811| 5.795| 5.554| 5.934| 6.016| 5.923| 6.111| 5.681| 3.791|
+
+
 # Checkpoint Scale
 <img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12b.png" alt="Example Image" width="500" height="350">
 <table>
