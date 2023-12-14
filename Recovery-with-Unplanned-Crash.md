@@ -44,7 +44,6 @@
   </tr>
 </table>
 
-
 <table>
   <tr>
     <th>Engines/Recover Phase</th>
@@ -55,39 +54,32 @@
   </tr>
   <tr>
     <td>FIR</td>
-    <td>0.24</td>
-    <td>0</td>
+    <td>1.65</td>
+    <td>0.12</td>
     <td>0.1</td>
-    <td>0.34</td>
-  </tr>
-  <tr>
-    <td>IMDB(checkpoint)</td>
-    <td>5.21</td>
-    <td>0</td>
-    <td>11.58</td>
-    <td>16.79</td>
+    <td>1.87</td>
   </tr>
   <tr>
     <td>Zen</td>
-    <td>6.18</td>
-    <td>0</td>
-    <td>0.07</td>
-    <td>6.25</td>
+    <td>70</td>
+    <td>32</td>
+    <td>0.1</td>
+    <td>102.1</td>
   </tr>
   <tr>
     <td>WBL (NVM index)</td>
     <td>0</td>
-    <td>0</td>
-    <td>0.07</td>
-    <td>0.07</td>
+    <td>0.85</td>
+    <td>0.1</td>
+    <td>0.95</td>
   </tr>
   <tr>
     <td>WBL(DRAM index)</td>
-    <td>6.15</td>
-    <td>0</td>
-    <td>0.07</td>
-    <td>6.22</td>
+    <td>68</td>
+    <td>0.88</td>
+    <td>0.1</td>
+    <td>68.98</td>
   </tr>
 </table>
-
+ 
 
