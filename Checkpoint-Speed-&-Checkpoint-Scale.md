@@ -47,7 +47,7 @@
   </tr>
 </table>
 # Checkpoint Scale
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12b.png" alt="Example Image">
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12b.png" alt="Example Image" width="500" height="350">
 <table>
   <tr>
     <th>Engines/Tpcc Warehouse</th>
