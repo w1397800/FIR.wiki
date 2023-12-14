@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <body>
+<h2>experiment image</h2>
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure9.png" alt="Example Image" width="600" height="400">
 
 <h2>ZipF=0</h2>
 <!-- Using the table element -->
