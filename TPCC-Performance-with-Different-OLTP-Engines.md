@@ -12,7 +12,7 @@ href="file:///C:/Users/wjh/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/wjh/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <!--[if !mso]>
-<style>
+
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 x\:* {behavior:url(#default#VML);}
@@ -112,13 +112,13 @@ rt
 	mso-char-type:none;
 	display:none;}
 -->
-</style>
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">
 
 
-Thread No | 10 | 20 | 30 | 40 | 50 | 60
+Engines/Thread No | 10 | 20 | 30 | 40 | 50 | 60
 -- | -- | -- | -- | -- | -- | --
 DRAM-DB(No Log) | 1.204512 | 1.678795 | 1.879862 | 2.076573 | 2.031162 | 1.960758
 FIR | 1.013469 | 1.410534 | 1.612385 | 1.710732 | 1.690894 | 1.686576
