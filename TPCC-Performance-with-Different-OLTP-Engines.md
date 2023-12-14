@@ -1,4 +1,3 @@
-![](experiment_results/Figure8a.png)
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,7 +6,7 @@
 <h2>Result Data and Image</h2>
 
 
-
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure8a.png" alt="Example Image" width="600" height="400">
 
 
 
