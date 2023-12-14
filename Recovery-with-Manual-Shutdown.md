@@ -1,5 +1,6 @@
 <img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure11.png" alt="Example Image" width="800" height="350">
 
+# Warehouse: 128
 | Engines/Recover Phase | Build Index | Redo/Undo | Load  | sum   |
 |------------------------|-------------|-----------|-------|-------|
 | FIR                    | 0.245       | 0         | 0.081 | 0.326 |
@@ -7,7 +8,7 @@
 | Zen                    | 6.188       | 0         | 0.075 | 6.263 |
 | WBL (NVM index)        | 0           | 0         | 0.092 | 0.092 |
 | WBL(DRAM index)        | 6.195       | 0         | 0.11  | 6.305 |
-
+# Warehouse: 2048
 | Engines/Recover Phase | Build Index | Redo/Undo | Load  | sum   |
 |------------------------|-------------|-----------|-------|-------|
 | FIR                    | 1.46        | 0         | 0.094 | 1.554 |
