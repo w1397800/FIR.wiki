@@ -1,5 +1,5 @@
 # Checkpoint Speed
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12a.png" alt="Example Image" width="500" height="350">
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure13a.png" alt="Example Image" width="500" height="350">
 
 | Engines/ZipF | 0    | 0.1  | 0.2  | 0.3  | 0.4  | 0.5  | 0.6  | 0.7  | 0.8  | 0.9  |
 |--------------|------|------|------|------|------|------|------|------|------|------|
@@ -10,7 +10,7 @@
 | IACoW	       | 10.517|10.672| 10.524| 10.423| 10.558| 10.597| 10.336| 10.382| 10.480| 10.568|
 
 # Checkpoint Scale
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12b.png" alt="Example Image" width="500" height="350">
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure13b.png" alt="Example Image" width="500" height="350">
 <table>
   <tr>
     <th>Engines/Tpcc Warehouse</th>
