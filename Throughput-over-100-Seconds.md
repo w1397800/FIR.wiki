@@ -1,4 +1,4 @@
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure13.png" alt="Example Image" width="600" height="350">
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure14.png" alt="Example Image" width="600" height="350">
 
 | Time/Checkpoint Model | Baseline | Cost Model | Full     |     IACoW |
 |------------------------|----------|------------|----------|---------- |
