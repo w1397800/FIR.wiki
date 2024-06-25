@@ -1,5 +1,5 @@
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12(a).png" alt="Example Image" width="800" height="350">
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12(b).png" alt="Example Image" width="800" height="350">
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12(a).png" alt="Example Image" width="800" height="500">
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12(b).png" alt="Example Image" width="800" height="500">
 
 # Warehouse: 128
 | Engines/Recover Phase | Build Index | Redo/Undo | Load  | sum   |
