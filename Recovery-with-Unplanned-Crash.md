@@ -1,5 +1,4 @@
 <img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure11(a).png" alt="Example Image" width="800" height="500">
-<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure11(b).png" alt="Example Image" width="800" height="500">
 
 # Warehouse: 128
 | Engines/Recover Phase | Build Index | Redo/Undo | Load  | sum   |
@@ -10,6 +9,8 @@
 | WBL (NVM index)        | 0           | 0.857     | 0.082 | 0.939 |
 | WBL(DRAM index)        | 6.231       | 0.282     | 0.088 | 6.601 |
 | IACoW                  | 0.156       | 0.073     | 0.075 | 0.295 |
+
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure11(b).png" alt="Example Image" width="800" height="500">
 
 # Warehouse: 2048
 | Engines/Recover Phase | Build Index | Redo/Undo | Load  | sum   |
