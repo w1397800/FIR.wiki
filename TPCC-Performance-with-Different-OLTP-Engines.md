@@ -10,6 +10,8 @@
 
 <img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure8b.png" alt="Example Image" width="600" height="400">
 
+<img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure8c.png" alt="Example Image" width="600" height="400">
+
 <table>
   <tr>
     <th>Engines/Thread No</th>
