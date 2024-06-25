@@ -11,6 +11,7 @@
 | IACoW                  | 0.152       | 0         | 0.132 | 0.284 |
 
 <img src="https://github.com/w1397800/FIR/blob/master/experiment_results/Figure12(b).png" alt="Example Image" width="800" height="500">
+
 # Warehouse: 2048
 | Engines/Recover Phase | Build Index | Redo/Undo | Load  | sum   |
 |------------------------|-------------|-----------|-------|-------|
