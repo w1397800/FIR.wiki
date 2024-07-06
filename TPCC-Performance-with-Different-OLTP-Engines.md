@@ -111,71 +111,72 @@
     </tr>
     <tr>
         <th>avg</th>
-        <td>31</td>
-        <td>140</td>
-        <td>82</td>
-        <td>59</td>
-        <td>125</td>
-        <td>96</td>
-        <td>93</td>
-        <td>145</td>
+        <td>43</td>
+        <td>55</td>
+        <td>56</td>
+        <td>68</td>
+        <td>80</td>
+        <td>95</td>
+        <td>62</td>
+        <td>67</td>
     </tr>
     <tr>
         <th>95th</th>
-        <td>141</td>
-        <td>138</td>
-        <td>138</td>
-        <td>141</td>
-        <td>77</td>
-        <td>93</td>
-        <td>154</td>
-        <td>71</td>
+        <td>52</td>
+        <td>70</td>
+        <td>68</td>
+        <td>80</td>
+        <td>111</td>
+        <td>135</td>
+        <td>78</td>
+        <td>95</td>
     </tr>
     <tr>
         <th>99th</th>
-        <td>44</td>
-        <td>138</td>
-        <td>150</td>
-        <td>69</td>
-        <td>98</td>
-        <td>35</td>
-        <td>97</td>
         <td>63</td>
+        <td>80</td>
+        <td>78</td>
+        <td>93</td>
+        <td>123</td>
+        <td>152</td>
+        <td>90</td>
+        <td>103</td>
     </tr>
     <tr>
         <th>avg</th>
-        <td>162</td>
-        <td>35</td>
-        <td>104</td>
-        <td>92</td>
-        <td>184</td>
-        <td>122</td>
+        <td>8</td>
+        <td>13</td>
+        <td>14</td>
+        <td>22</td>
+        <td>30</td>
         <td>43</td>
-        <td>147</td>
+        <td>19</td>
+        <td>22</td>
     </tr>
     <tr>
         <th>95th</th>
-        <td>105</td>
-        <td>93</td>
-        <td>199</td>
-        <td>65</td>
-        <td>59</td>
-        <td>119</td>
-        <td>195</td>
-        <td>97</td>
+        <td>11</td>
+        <td>15</td>
+        <td>16</td>
+        <td>27</td>
+        <td>42</td>
+        <td>57</td>
+        <td>25</td>
+        <td>30</td>
     </tr>
     <tr>
         <th>99th</th>
-        <td>154</td>
-        <td>155</td>
-        <td>118</td>
-        <td>87</td>
-        <td>179</td>
-        <td>81</td>
-        <td>140</td>
-        <td>34</td>
+        <td>15</td>
+        <td>19</td>
+        <td>18</td>
+        <td>33</td>
+        <td>50</td>
+        <td>66</td>
+        <td>33</td>
+        <td>40</td>
     </tr>
 </table>
+
 
 </body>
 </html>
